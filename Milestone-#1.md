@@ -157,8 +157,21 @@ react-calculator
     └── 
 ```
 
-
 3. Run the application with `npm start` and make sure that everything works correctly.
+```
+Starting the development server...
+> react-calculator@0.1.0 start /mnt/d/Google_Drive/Microverse/6.React/react-calculator
+> react-scripts start
+
+Compiled with warnings.
+
+./src/index.js
+  Line 1:8:  'React' is defined but never used     no-unused-vars
+  Line 2:8:  'ReactDOM' is defined but never used  no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+```
 
 4. Follow the instructions in `create-react-app-buildpack` to deploy the app to Heroku
     - Initialize a git repo
