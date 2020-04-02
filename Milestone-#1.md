@@ -137,6 +137,26 @@ Happy hacking!
 ```
 
 2. Delete any unnecessary file or asset
+```
+react-calculator
+├── README.md
+├── node_modules
+├── package.json
+├── .gitignore
+├── public
+│   ├── favicon.ico
+│   ├── index.html
+│   └── manifest.json
+└── src
+    ├── 
+    ├── 
+    ├── 
+    ├── 
+    ├── 
+    ├── 
+    └── 
+```
+
 
 3. Run the application with `npm start` and make sure that everything works correctly.
 
