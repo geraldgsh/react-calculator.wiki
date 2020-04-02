@@ -148,8 +148,8 @@ react-calculator
 │   ├── index.html
 │   └── manifest.json
 └── src
-    ├── 
-    ├── 
+    ├── index.js
+    ├── index.css
     ├── 
     ├── 
     ├── 
