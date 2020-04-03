@@ -11,8 +11,24 @@ displaying the outcome of the calculations, and a **ButtonPanel** component whic
     - Create four files in there, each one representing one React component. For instance, the 'App' component should be
      placed in 'src/components/App.js'.
 
+
 ```sh
-See above
+react-calculator
+├── README.md
+├── node_modules
+├── package.json
+├── .gitignore
+├── public
+│   ├── favicon.ico
+│   ├── index.html
+│   └── manifest.json
+└── src
+    ├── index.js
+    ├── components
+        ├── App.js
+        ├── Display.js
+        ├── Button.js
+        └── ButtonPanel
 ```
 
 2. Implement the **App** component
