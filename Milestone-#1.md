@@ -224,6 +224,41 @@ Opening browser to https://cli-auth.heroku.com/auth/cli/browser/b4970bcb-a731-4f
 heroku: Waiting for login...
 Logging in... done
 Logged in as xxxxh@xxxmail.com
+
+$ heroku apps:destroy
+ »   Warning: heroku update available from 7.35.0 to 7.39.2.
+ !    WARNING: This will delete react-calculate including all add-ons.
+ !    To proceed, type react-calculate or re-run this command with --confirm
+ !    myapp
+
+> myapp
+Destroying myapp (including all add-ons)... done
+
+$ heroku create
+ »   Warning: heroku update available from 7.35.0 to 7.39.2.
+Creating app... done, protected-coast-99868
+https://protected-coast-99868.herokuapp.com/ | https://git.heroku.com/protected-coast-99868.git
+
+$ sudo apt-get update && sudo apt-get upgrade heroku
+[sudo] password for xxxx:
+Hit:1 http://archive.ubuntu.com/ubuntu xenial InRelease
+Get:2 http://security.ubuntu.com/ubuntu xenial-security InRelease [109 kB]
+Get:3 https://cli-assets.heroku.com/apt ./ InRelease [2,879 B]
+Hit:4 https://deb.nodesource.com/node_8.x xenial InRelease
+Get:5 http://archive.ubuntu.com/ubuntu xenial-updates InRelease [109 kB]
+Get:6 https://dl.yarnpkg.com/debian stable InRelease [17.1 kB]
+.
+.
+.
+
+$ heroku apps:rename react-calculate --app protected-coast-99868
+ »   Warning: heroku update available from 7.35.0 to 7.39.2.
+Renaming protected-coast-99868 to react-calculate... done
+https://react-calculate.herokuapp.com/ | https://git.heroku.com/react-calculate.git
+Git remote heroku updated
+ !    Don't forget to update git remotes for all other local checkouts of the
+ !    app.
+
 ```
 
 #### Commit and deploy to Heroku
