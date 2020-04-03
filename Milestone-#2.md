@@ -31,9 +31,7 @@ react-calculator
     - Create four files in there, each one representing one React component. For instance, the `App` component should be
      placed in `src/components/App.js`.
 
-```sh
-See above
-```
+
 
 2. Implement the **App** component
     - **App** should implement the `render` function.
