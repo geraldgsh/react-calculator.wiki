@@ -215,6 +215,24 @@ To https://git.heroku.com/react-calculate.git
 ```
 
 #### Make sure the Heroku app works correctly
+```
+$ heroku open
+ »   Warning: heroku update available from 7.35.0 to 7.39.2.
+```
 
 #### Push everything to Github
+```
+$ git push -u origin milestone-one
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 277 bytes | 277.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/geraldgsh/react-calculator.git
+   e078c7c..86f292d  milestone-one -> milestone-one
+Branch 'milestone-one' set up to track remote branch 'milestone-one' from 'origin'.
+```
+
 #### Documentation: [https://github.com/mars/create-react-app-buildpack](https://github.com/mars/create-react-app-buildpack)
