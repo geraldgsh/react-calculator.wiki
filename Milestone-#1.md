@@ -174,7 +174,8 @@ To ignore, add // eslint-disable-next-line to the line before.
 ```
 
 4. Follow the instructions in `create-react-app-buildpack` to deploy the app to Heroku
-    - Initialize a git repo
+
+#### Initialize a git repo
 ```
 $ git init
 Initialized empty Git repository in ../react-calculator/.git/
@@ -213,8 +214,19 @@ To https://github.com/geraldgsh/react-calculator.git
 Branch 'master' set up to track remote branch 'master' from 'origin'.
 
 ```
-    - Create a Heroku app
-    - Commit and deploy to Heroku
-    - Make sure the Heroku app works correctly
-    - Push everything to Github
-    - Documentation: [https://github.com/mars/create-react-app-buildpack](https://github.com/mars/create-react-app-buildpack)
+#### Create a Heroku app
+
+```
+$ heroku login
+ »   Warning: heroku update available from 7.35.0 to 7.35.1.
+heroku: Press any key to open up the browser to login or q to exit:
+Opening browser to https://cli-auth.heroku.com/auth/cli/browser/b4970bcb-a731-4fc1-a437-2d64a67f438a
+heroku: Waiting for login...
+Logging in... done
+Logged in as xxxxh@xxxmail.com
+```
+
+#### Commit and deploy to Heroku
+#### Make sure the Heroku app works correctly
+#### Push everything to Github
+#### Documentation: [https://github.com/mars/create-react-app-buildpack](https://github.com/mars/create-react-app-buildpack)
