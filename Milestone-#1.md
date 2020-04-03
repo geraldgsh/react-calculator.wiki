@@ -6,10 +6,10 @@ Every project has its beginning in setting up some basic structure and tooling. 
 1. Use `create-react-app` to initialize a new React app
     - Documentation: [https://github.com/facebook/create-react-app](https://github.com/facebook/create-react-app)
 ```sh
-$ npx create-react-app react-calculator
-npx: installed 99 in 10.01s
+$ npx create-react-app@3.x react-calculator
+npx: installed 99 in 14.968s
 
-Creating a new React app in ../react-calculator.
+Creating a new React app in /mnt/d/Google_Drive/Microverse/6.React/react-calculator.
 
 Installing packages. This might take a couple of minutes.
 Installing react, react-dom, and react-scripts with cra-template...
@@ -17,99 +17,10 @@ Installing react, react-dom, and react-scripts with cra-template...
 yarn add v1.21.1
 [1/4] Resolving packages...
 [2/4] Fetching packages...
-info fsevents@1.2.12: The platform "linux" is incompatible with this module.
-info "fsevents@1.2.12" is an optional dependency and failed compatibility check. Excluding it from installation.
-info fsevents@2.1.2: The platform "linux" is incompatible with this module.
-info "fsevents@2.1.2" is an optional dependency and failed compatibility check. Excluding it from installation.
-[3/4] Linking dependencies...
-warning "react-scripts > @typescript-eslint/eslint-plugin > tsutils@3.17.1" has unmet peer dependency "typescript@>=2.8.0 || >= 3.2.0-dev || >= 3.3.0-dev || >= 3.4.0-dev || >= 3.5.0-dev || >= 3.6.0-dev || >= 3.6.0-beta || >= 3.7.0-dev || >= 3.7.0-beta".
-[4/4] Building fresh packages...
-success Saved lockfile.
-warning Your current version of Yarn is out of date. The latest version is "1.22.4", while you're on "1.21.1".
-info To upgrade, run the following command:
-$ sudo apt-get update && sudo apt-get install yarn
-success Saved 13 new dependencies.
-info Direct dependencies
-├─ cra-template@1.0.3
-├─ react-dom@16.13.1
-├─ react-scripts@3.4.1
-└─ react@16.13.1
-info All dependencies
-├─ @babel/plugin-transform-flow-strip-types@7.9.0
-├─ @babel/plugin-transform-runtime@7.9.0
-├─ @babel/plugin-transform-typescript@7.9.4
-├─ @babel/preset-typescript@7.9.0
-├─ babel-preset-react-app@9.1.2
-├─ cra-template@1.0.3
-├─ eslint-config-react-app@5.2.1
-├─ react-dev-utils@10.2.1
-├─ react-dom@16.13.1
-├─ react-error-overlay@6.0.7
-├─ react-scripts@3.4.1
-├─ react@16.13.1
-└─ scheduler@0.19.1
-Done in 34.61s.
+.
+.
+.
 
-Initialized a git repository.
-
-Installing template dependencies using yarnpkg...
-yarn add v1.21.1
-[1/4] Resolving packages...
-[2/4] Fetching packages...
-info fsevents@2.1.2: The platform "linux" is incompatible with this module.
-info "fsevents@2.1.2" is an optional dependency and failed compatibility check. Excluding it from installation.
-info fsevents@1.2.12: The platform "linux" is incompatible with this module.
-info "fsevents@1.2.12" is an optional dependency and failed compatibility check. Excluding it from installation.
-[3/4] Linking dependencies...
-warning "react-scripts > @typescript-eslint/eslint-plugin > tsutils@3.17.1" has unmet peer dependency "typescript@>=2.8.
-0 || >= 3.2.0-dev || >= 3.3.0-dev || >= 3.4.0-dev || >= 3.5.0-dev || >= 3.6.0-dev || >= 3.6.0-beta || >= 3.7.0-dev || >=
- 3.7.0-beta".
-warning " > @testing-library/user-event@7.2.1" has unmet peer dependency "@testing-library/dom@>=5".
-[4/4] Building fresh packages...
-success Saved lockfile.
-success Saved 20 new dependencies.
-info Direct dependencies
-├─ @testing-library/jest-dom@4.2.4
-├─ @testing-library/react@9.5.0
-├─ @testing-library/user-event@7.2.1
-├─ react-dom@16.13.1
-└─ react@16.13.1
-info All dependencies
-├─ @babel/runtime-corejs3@7.9.2
-├─ @sheerun/mutationobserver-shim@0.3.3
-├─ @testing-library/dom@6.16.0
-├─ @testing-library/jest-dom@4.2.4
-├─ @testing-library/react@9.5.0
-├─ @testing-library/user-event@7.2.1
-├─ @types/prop-types@15.7.3
-├─ @types/react-dom@16.9.6
-├─ @types/react@16.9.32
-├─ @types/testing-library__dom@7.0.1
-├─ @types/testing-library__react@9.1.3
-├─ css.escape@1.5.1
-├─ csstype@2.6.10
-├─ dom-accessibility-api@0.3.0
-├─ min-indent@1.0.0
-├─ react-dom@16.13.1
-├─ react@16.13.1
-├─ redent@3.0.0
-├─ strip-indent@3.0.0
-└─ wait-for-expect@3.0.2
-Done in 13.90s.
-Removing template package using yarnpkg...
-
-yarn remove v1.21.1
-[1/2] Removing module cra-template...
-[2/2] Regenerating lockfile and installing missing dependencies...
-info fsevents@2.1.2: The platform "linux" is incompatible with this module.
-info "fsevents@2.1.2" is an optional dependency and failed compatibility check. Excluding it from installation.
-info fsevents@1.2.12: The platform "linux" is incompatible with this module.
-info "fsevents@1.2.12" is an optional dependency and failed compatibility check. Excluding it from installation.
-warning " > @testing-library/user-event@7.2.1" has unmet peer dependency "@testing-library/dom@>=5".
-warning "react-scripts > @typescript-eslint/eslint-plugin > tsutils@3.17.1" has unmet peer dependency "typescript@>=2.8.
-0 || >= 3.2.0-dev || >= 3.3.0-dev || >= 3.4.0-dev || >= 3.5.0-dev || >= 3.6.0-dev || >= 3.6.0-beta || >= 3.7.0-dev || >=
- 3.7.0-beta".
-success Uninstalled packages.
 Done in 12.43s.
 
 Success! Created react-calculator at ../react-calculator
@@ -239,6 +150,15 @@ $ heroku create
 Creating app... done, protected-coast-99868
 https://protected-coast-99868.herokuapp.com/ | https://git.heroku.com/protected-coast-99868.git
 
+$ heroku apps:destroy
+ »   Warning: heroku update available from 7.35.0 to 7.39.2.
+ !    WARNING: This will delete react-calculate including all add-ons.
+ !    To proceed, type react-calculate or re-run this command with --confirm
+ !    myapp
+
+> myapp
+Destroying react-calculate (including all add-ons)... done
+
 $ sudo apt-get update && sudo apt-get upgrade heroku
 [sudo] password for xxxx:
 Hit:1 http://archive.ubuntu.com/ubuntu xenial InRelease
@@ -258,6 +178,12 @@ https://react-calculate.herokuapp.com/ | https://git.heroku.com/react-calculate.
 Git remote heroku updated
  !    Don't forget to update git remotes for all other local checkouts of the
  !    app.
+
+$ heroku create react-calculate --buildpack mars/create-react-app
+ »   Warning: heroku update available from 7.35.0 to 7.39.2.
+Creating react-calculate... done
+Setting buildpack to mars/create-react-app... done
+https://react-calculate.herokuapp.com/ | https://git.heroku.com/react-calculate.git
 
 ```
 
