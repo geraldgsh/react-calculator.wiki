@@ -236,3 +236,80 @@ Branch 'milestone-one' set up to track remote branch 'milestone-one' from 'origi
 ```
 
 #### Documentation: [https://github.com/mars/create-react-app-buildpack](https://github.com/mars/create-react-app-buildpack)
+
+### Setup ESLint
+
+```
+$ npm install eslint eslint-config-airbnb --save-dev
+
+> core-js@2.6.11 postinstall /mnt/d/Google_Drive/Microverse/6.React/react-calculator/node_modules/babel-runtime/node_mod
+ules/core-js
+> node -e "try{require('./postinstall')}catch(e){}"
+
+Thank you for using core-js ( https://github.com/zloirock/core-js ) for polyfilling JavaScript standard library!
+
+The project needs your help! Please consider supporting of core-js on Open Collective or Patreon:
+> https://opencollective.com/core-js
+> https://www.patreon.com/zloirock
+
+Also, the author of core-js ( https://github.com/zloirock ) is looking for a good job -)
+.
+.
+```
+
+```
+$ npx eslint --init
+? How would you like to use ESLint? To check syntax, find problems, and enforce code style
+? What type of modules does your project use? JavaScript modules (import/export)
+? Which framework does your project use? React
+? Does your project use TypeScript? No
+? Where does your code run? Browser
+? How would you like to define a style for your project? Use a popular style guide
+? Which style guide do you want to follow? Airbnb: https://github.com/airbnb/javascript
+? What format do you want your config file to be in? JSON
+Checking peerDependencies of eslint-config-airbnb@latest
+The config that you've selected requires the following dependencies:
+
+eslint-plugin-react@^7.19.0 eslint-config-airbnb@latest eslint@^5.16.0 || ^6.8.0 eslint-plugin-import@^2.20.1 eslint-plu
+gin-jsx-a11y@^6.2.3 eslint-plugin-react-hooks@^2.5.0 || ^1.7.0
+? Would you like to install them now with npm? Yes
+Installing eslint-plugin-react@^7.19.0, eslint-config-airbnb@latest, eslint@^5.16.0 || ^6.8.0, eslint-plugin-import@^2.2
+0.1, eslint-plugin-jsx-a11y@^6.2.3, eslint-plugin-react-hooks@^2.5.0 || ^1.7.0
+npm WARN rollback Rolling back readable-stream@2.3.7 failed (this is probably harmless): EINVAL: invalid argument, lstat
+ '/mnt/d/Google_Drive/Microverse/6.React/react-calculator/node_modules/fsevents/node_modules'
+npm WARN tsutils@3.17.1 requires a peer of typescript@>=2.8.0 || >= 3.2.0-dev || >= 3.3.0-dev || >= 3.4.0-dev || >= 3.5.
+0-dev || >= 3.6.0-dev || >= 3.6.0-beta || >= 3.7.0-dev || >= 3.7.0-beta but none is installed. You must install peer dep
+endencies yourself.
+npm WARN acorn-jsx@5.2.0 requires a peer of acorn@^6.0.0 || ^7.0.0 but none is installed. You must install peer dependen
+cies yourself.
+
++ eslint-config-airbnb@18.1.0
++ eslint-plugin-react@7.19.0
++ eslint-plugin-jsx-a11y@6.2.3
++ eslint@6.8.0
++ eslint-plugin-react-hooks@2.5.1
++ eslint-plugin-import@2.20.2
+added 4 packages from 1 contributor, removed 9 packages, updated 13 packages and audited 1030231 packages in 25.464s
+
+50 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+Successfully created .eslintrc.json file in /mnt/d/Google_Drive/Microverse/6.React/react-calculator
+```
+
+### Install Jest
+
+```
+$ npm install --save-dev jest
+
++ jest@25.2.6
+added 497 packages from 192 contributors, removed 7 packages, updated 38 packages, moved 1 package and audited 1279329 p
+ackages in 40.337s
+
+60 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
