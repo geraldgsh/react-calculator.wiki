@@ -188,6 +188,27 @@ https://react-calculate.herokuapp.com/ | https://git.heroku.com/react-calculate.
 ```
 
 #### Commit and deploy to Heroku
+```
+$ git push heroku milestone-one:master
+Enumerating objects: 29, done.
+Counting objects: 100% (29/29), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (28/28), done.
+Writing objects: 100% (29/29), 198.19 KiB | 7.62 MiB/s, done.
+Total 29 (delta 6), reused 0 (delta 0)
+remote: Compressing source files... done.
+remote: Building source:
+remote:
+remote: -----> React.js (create-react-app) multi app detected
+remote: =====> Downloading Buildpack: https://github.com/heroku/heroku-buildpack-multi.git
+remote: =====> Detected Framework: Multipack
+remote: =====> Downloading Buildpack: https://github.com/heroku/heroku-buildpack-nodejs.git
+remote: =====> Detected Framework: Node.js
+.
+.
+
+```
+
 #### Make sure the Heroku app works correctly
 #### Push everything to Github
 #### Documentation: [https://github.com/mars/create-react-app-buildpack](https://github.com/mars/create-react-app-buildpack)
