@@ -206,9 +206,15 @@ remote: =====> Downloading Buildpack: https://github.com/heroku/heroku-buildpack
 remote: =====> Detected Framework: Node.js
 .
 .
-
+remote:        Released v3
+remote:        https://react-calculate.herokuapp.com/ deployed to Heroku
+remote:
+remote: Verifying deploy... done.
+To https://git.heroku.com/react-calculate.git
+ * [new branch]      milestone-one -> master
 ```
 
 #### Make sure the Heroku app works correctly
+
 #### Push everything to Github
 #### Documentation: [https://github.com/mars/create-react-app-buildpack](https://github.com/mars/create-react-app-buildpack)
