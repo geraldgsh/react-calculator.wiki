@@ -175,6 +175,44 @@ To ignore, add // eslint-disable-next-line to the line before.
 
 4. Follow the instructions in `create-react-app-buildpack` to deploy the app to Heroku
     - Initialize a git repo
+```
+$ git init
+Initialized empty Git repository in ../react-calculator/.git/
+
+$ git add .
+
+$ git commit -m 'first commit'
+[master (root-commit) 4ccf27a] first commit
+ 14 files changed, 11128 insertions(+)
+ create mode 100644 .eslintrc.json
+ create mode 100644 .gitignore
+ create mode 100644 .stickler.yml
+ create mode 100644 package.json
+ create mode 100644 public/favicon.ico
+ create mode 100644 public/index.html
+ create mode 100644 public/logo192.png
+ create mode 100644 public/logo512.png
+ create mode 100644 public/manifest.json
+ create mode 100644 public/robots.txt
+ create mode 100644 readme.md
+ create mode 100644 src/index.css
+ create mode 100644 src/index.js
+ create mode 100644 yarn.lock
+
+$ git remote add origin https://github.com/geraldgsh/react-calculator.git
+
+$ git push -u origin master
+Enumerating objects: 18, done.
+Counting objects: 100% (18/18), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (17/17), done.
+Writing objects: 100% (18/18), 197.09 KiB | 8.57 MiB/s, done.
+Total 18 (delta 0), reused 0 (delta 0)
+To https://github.com/geraldgsh/react-calculator.git
+ * [new branch]      master -> master
+Branch 'master' set up to track remote branch 'master' from 'origin'.
+
+```
     - Create a Heroku app
     - Commit and deploy to Heroku
     - Make sure the Heroku app works correctly
