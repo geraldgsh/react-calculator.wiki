@@ -68,6 +68,38 @@ react-calculator
     └── 
 ```
 
+2.1 Install prop-types
+
+```
+$ npm install --save prop-types
+
++ prop-types@15.7.2
+removed 7 packages, updated 1 package and audited 1279334 packages in 20.013s
+
+60 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
+Source [here](https://www.npmjs.com/package/prop-types) & [here](https://reactjs.org/docs/typechecking-with-proptypes.html).
+
+2.2 Install big.js
+
+```
+$ npm install big.js
+
++ big.js@5.2.2
+removed 7 packages, updated 1 package and audited 1279335 packages in 12.308s
+
+60 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
+
+Source [here](https://www.npmjs.com/package/big-js)
+
+
 3. Run the application with `npm start` and make sure that everything works correctly.
 ```
 Starting the development server...
