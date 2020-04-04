@@ -35,13 +35,86 @@ react-calculator
     - **App** should implement the `render` function.
     - The `render` function should display **Display** and **ButtonPanel**.
     - **REMEMBER!** JSX will not compile unless your render function returns a single element. Wrap the children components with a div tag and give it an appropriate ID.
+
+```js
+./components/App.js
+
+import React from 'react';
+import Display from './Display';
+import ButtonPanel from './ButtonPanel';
+
+export default class Application extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {};
+  }
+
+  render() {
+    return (
+      <div className="app">
+        <Display />
+        <ButtonPanel />
+      </div>
+    );
+  }
+}
+```
+
 3. Implement the **Display** component
     - It should accept the result of the calculation as an incoming prop.
     - The result prop should be a String.
     - The default value of the result prop should be 0.
+
+```js
+import React from 'react';
+import PropTypes from 'prop-types';
+
+const Display = props => {
+  const { result } = props;
+  return (
+    <div className="display">
+      {result}
+    </div>
+  );
+};
+
+Display.prop = {
+  result: PropTypes.string,
+};
+
+Display.defaultProps = {
+  result: '0',
+};
+
+export default Display;
+```
+
 4. Implement the **Button** component
     - It should accept a button name as a prop.
     - The button name prop should be a String.
+
+```
+./components/button.js
+
+import React from 'react';
+import PropTypes from 'prop-types';
+
+const Button = props => {
+  const { name } = props;
+  return (
+    <button className="buttons" type="button">
+      {name}
+    </button>
+  );
+};
+Button.propTypes = {
+  name: PropTypes.string.isRequired,
+};
+
+export default Button;
+
+```
+
 5. Implement the **ButtonPanel** component
     - It should render the calculator panel with all the buttons in the following groups: (use divs to divide buttons into groups)
         - Group 1: AC, +/-, %, +
@@ -49,6 +122,53 @@ react-calculator
         - Group 3: 4, 5, 6, -
         - Group 4: 1, 2, 3, +
         - Group 5: 0, ., =
+
+```js
+./components/ButtonPanel.js
+
+import React from 'react';
+import Button from './Button';
+
+const ButtonPanel = () => {
+  return (
+    <div className="buttonpanel">
+      <div>
+        <Button name="AC" />
+        <Button name="+/-" />
+        <Button name="%" />
+        <Button name="÷" />
+      </div>
+      <div>
+        <Button name="7" />
+        <Button name="8" />
+        <Button name="9" />
+        <Button name="X" />
+      </div>
+      <div>
+        <Button name="4" />
+        <Button name="5" />
+        <Button name="6" />
+        <Button name="-" />
+      </div>
+      <div>
+        <Button name="1" />
+        <Button name="2" />
+        <Button name="3" />
+        <Button name="+" />
+      </div>
+      <div>
+        <Button name="0" />
+        <Button name="." />
+        <Button name="=" />
+      </div>
+    </div>
+  );
+};
+
+export default ButtonPanel;
+
+```
+
 
 If you fulfilled all requirements properly, you should see a pretty ugly page full of non-functional buttons. Don't worry, you will add some functionality in the next milestone!
 
