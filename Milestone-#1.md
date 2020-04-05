@@ -345,3 +345,17 @@ ackages in 40.337s
 
 found 0 vulnerabilities
 ```
+
+### Setup Babel ESlint
+
+```
+$ npm install eslint babel-eslint --save-dev
++ eslint@6.8.0
++ babel-eslint@10.1.0
+added 4 packages from 4 contributors, removed 7 packages, updated 2 packages and audited 1030312 packages in 12.124s
+
+59 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
