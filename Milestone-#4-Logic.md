@@ -32,6 +32,18 @@ react-calculator
         └── operate.js
 ```
 
+```
+$ npm install big.js
+
++ big.js@5.2.2
+removed 7 packages, updated 1 package and audited 1279335 packages in 12.308s
+
+60 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
+
 2. Implement the `calculate.js` module
     - It should contain one default method: `calculate`.
     - The `calculate` method should accept a calculator data object and a button name as arguments.
