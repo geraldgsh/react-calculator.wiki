@@ -4,8 +4,34 @@ Let's put aside the React work for a moment. We will now focus on the heart of t
 ## Requirements
 
 1. Preparation
-    - Create a new `logic` folder inside `src` and initialize two javascript files there: `calculate.js` and `operate.js`.
-    - Add the [big.js](https://github.com/MikeMcl/big.js/) package to your project dependencies.
+##### - Create a new `logic` folder inside `src` and initialize two javascript files there: `calculate.js` and `operate.js`.
+##### - Add the [big.js](https://github.com/MikeMcl/big.js/) package to your project dependencies.
+
+```
+react-calculator
+├── README.md
+├── node_modules
+├── package.json
+├── .gitignore
+├── public
+│   ├── favicon.ico
+│   ├── index.html
+│   └── manifest.json
+└── src
+    ├── index.js
+    ├── index.css
+    ├── components
+        ├── App.js
+        ├── Button.js
+        ├── ButtonPanel.js
+        └── DIsplay.js
+    ├── styles
+        └── styles.css
+    ├── logic
+        ├── calculate.js
+        └── operate.js
+```
+
 2. Implement the `calculate.js` module
     - It should contain one default method: `calculate`.
     - The `calculate` method should accept a calculator data object and a button name as arguments.
