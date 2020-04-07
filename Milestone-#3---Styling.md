@@ -96,5 +96,66 @@ import '../styles/styles.css';
 
 
 5. Pass "color" and "wide" props to the Button
-    - The `color` prop should be used to customize the color of the button. If it is not passed, the button should have an orange background by default.
-    - The `wide` prop should accept a boolean to indicate that the button should have twice the standard width (used for the "0" button).
+##### - The `color` prop should be used to customize the color of the button. If it is not passed, the button should have an orange background by default.
+##### - The `wide` prop should accept a boolean to indicate that the button should have twice the standard width (used for the "0" button).
+
+```js
+./src/buttonPanel.js
+
+const ButtonPanel = () => {
+  const Gray = '#e0e0e0';
+  return (
+    <div className="buttonpanel">
+      <div>
+        <Button name="AC" color={Gray} />
+        <Button name="+/-" color={Gray} />
+        <Button name="%" color={Gray} />
+        <Button name="÷" />
+      </div>
+      <div>
+        <Button name="7" color={Gray} />
+        <Button name="8" color={Gray} />
+        <Button name="9" color={Gray} />
+        <Button name="X" />
+      </div>
+      <div>
+        <Button name="4" color={Gray} />
+        <Button name="5" color={Gray} />
+        <Button name="6" color={Gray} />
+        <Button name="-" />
+      </div>
+      <div>
+        <Button name="1" color={Gray} />
+        <Button name="2" color={Gray} />
+        <Button name="3" color={Gray} />
+        <Button name="+" />
+      </div>
+      <div>
+        <Button name="0" color={Gray} half />
+        <Button name="." color={Gray} />
+        <Button name="=" />
+      </div>
+    </div>
+  );
+};
+
+```
+
+```js
+./src/buttonPanel.js
+
+const Button = props => {
+  const { name, color, half } = props;
+  const styling = {
+    width: half ? '50%' : '25%',
+    background: color
+  }
+.
+.
+}
+
+Button.defaultProps = {
+  half: false,
+  color: 'orange',
+};
+```
