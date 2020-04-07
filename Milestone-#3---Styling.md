@@ -35,18 +35,66 @@ import '../styles/styles.css';
 ```
 
 2. Style the **Display** component
-    - It should have a gray background.
-    - It should have a height set to 100px.
-    - The result should be presented with a white and bold text.
-    - The result should have padding from the edges.
-    - The result should be aligned to the right.
+##### - It should have a gray background.
+##### - It should have a height set to 100px.
+##### - The result should be presented with a white and bold text.
+##### - The result should have padding from the edges.
+##### - The result should be aligned to the right.
+
+```css
+./styles/styles.css
+
+.display {
+  background: gray;
+  border-width: 0;
+  color: white; 
+  font-size: 85px;
+  font-weight: bold;
+  height: 100px;
+  padding: 0 30px 10px 30px;
+  text-align: right;
+}
+```
+
 3. Style the **ButtonPanel** component
-    - Each row (display and group buttons) should have a height of 100 px.
-    - The Button groups should be displayed horizontally in rows.
+##### - Each row (display and group buttons) should have a height of 100 px.
+##### - The Button groups should be displayed horizontally in rows.
+
+```css
+./styles/styles.css
+
+.buttonpanel {
+  display: flex;
+  flex-direction: column;
+}
+
+.buttonpanel > div {
+  height: 100px;
+}
+
+```
+
 4. Style the **Button** component
-    - Button should take 25% of the container width, except for the button that represents the "0" (zero).
-    - The text in the buttons should be centered and displayed in black color.
-    - Each button should have a border.
+##### - Button should take 25% of the container width, except for the button that represents the "0" (zero).
+##### - The text in the buttons should be centered and displayed in black color.
+##### - Each button should have a border.
+
+```css
+./styles/styles.css
+
+.buttonpanel > div > button {
+  border: darkgray 1px solid;
+  font-size: xx-large;
+  height: 100px;
+  width: 25%;
+}
+
+.buttonpanel > div > .buttons:hover {
+  border: blue 1px solid;
+}
+```
+
+
 5. Pass "color" and "wide" props to the Button
     - The `color` prop should be used to customize the color of the button. If it is not passed, the button should have an orange background by default.
     - The `wide` prop should accept a boolean to indicate that the button should have twice the standard width (used for the "0" button).
