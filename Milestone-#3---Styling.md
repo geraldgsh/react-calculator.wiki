@@ -8,7 +8,31 @@ At the end of this milestone, the styled version of the calculator should look l
 ## Requirements
 
 1. Use flex display mode for **App**, **Display** and **ButtonPanel** components
-    - The Calculator width should be 700px.
+#### -The Calculator width should be 700px.
+
+```js
+./src/App.js
+
+import '../styles/styles.css';
+.
+.
+.
+```
+
+```css
+* {
+  box-sizing: border-box;
+}
+
+.app {  
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto 0 auto;
+  width: 700px;
+}
+```
+
+
 2. Style the **Display** component
     - It should have a gray background.
     - It should have a height set to 100px.
