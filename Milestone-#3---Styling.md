@@ -100,7 +100,7 @@ import '../styles/styles.css';
 ##### - The `wide` prop should accept a boolean to indicate that the button should have twice the standard width (used for the "0" button).
 
 ```js
-./src/buttonPanel.js
+./src/Button.js
 
 const ButtonPanel = () => {
   const Gray = '#e0e0e0';
@@ -142,7 +142,7 @@ const ButtonPanel = () => {
 ```
 
 ```js
-./src/buttonPanel.js
+./src/Button.js
 
 const Button = props => {
   const { name, color, half } = props;
