@@ -20,6 +20,8 @@ import '../styles/styles.css';
 ```
 
 ```css
+./styles/styles.css
+
 * {
   box-sizing: border-box;
 }
@@ -31,7 +33,6 @@ import '../styles/styles.css';
   width: 700px;
 }
 ```
-
 
 2. Style the **Display** component
     - It should have a gray background.
