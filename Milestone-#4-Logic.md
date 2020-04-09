@@ -51,7 +51,7 @@ found 0 vulnerabilities
 ##### - This method should use the buttonName argument to mutate the calculator's data object and return its modified version. For instance if `buttonName == "+/-"`, it should multiply `total` and `next` by `-1` to make it negative or positive.
 
 ```js
-./src/components/calculate.js
+./src/logic/calculate.js
 
 import operate from './operate';
 
@@ -97,7 +97,7 @@ export default calculate;
 ##### - If the `buttonName` in `calculate.js` is equal to any operation (e.g. +, -, x, ÷, %), `operate.js` should be used to calculate the `total` property.
 
 ```js
-./src/components/operate.js
+./src/logic/operate.js
 
 import Big from 'big-js';
 
