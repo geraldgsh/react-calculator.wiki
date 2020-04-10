@@ -246,6 +246,18 @@ To https://git.heroku.com/react-calculate.git
  * [new branch]      milestone-one -> master
 ```
 
+### Add a remote for your Production app and deployu
+By convention, the remote name "heroku" is typically used for the production application.
+```
+$ git remote add heroku https://git.heroku.com/app.git
+$ git push heroku master
+```
+
+### List your git remotes
+```
+$ git remote -v
+```
+
 #### Make sure the Heroku app works correctly
 ```
 $ heroku open
